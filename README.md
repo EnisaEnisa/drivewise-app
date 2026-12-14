@@ -28,8 +28,7 @@ The interface is designed with a mobile-first approach, focusing on clarity, usa
 ## 🛠️ Tools & Technologies
 
 - Figma – UI/UX design and prototyping
-- [Add your development technologies here]
-- [Add your implementation tools here]
+- Claude 
 
 ## 📱 Main Screens
 
