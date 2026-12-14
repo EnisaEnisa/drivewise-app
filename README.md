@@ -4,7 +4,7 @@
 
 The project focuses on creating an intuitive, visually engaging, and accessible interface that makes learning traffic rules easier and more effective.
 
-## ✨ Features
+## Features
 
 - **Onboarding Experience** – Introduces users to the app and its learning approach.
 - **Personal Dashboard** – Displays learning progress and quick access to practice activities.
@@ -25,7 +25,7 @@ DRIVEWISE features a clean, modern, and minimal visual style.
 
 The interface is designed with a mobile-first approach, focusing on clarity, usability, and consistency.
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 - Figma – UI/UX design and prototyping
 - Claude 
