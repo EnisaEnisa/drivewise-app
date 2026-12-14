@@ -1,4 +1,4 @@
-# DRIVEWISE – Driving Theory Test App 🚗
+# DRIVEWISE – Driving Theory Test App 
 
 **DRIVEWISE** is a modern mobile application concept designed to help learners prepare for the UK driving theory test through interactive practice questions, mock exams, progress tracking, and a user-friendly learning experience.
 
@@ -13,7 +13,7 @@ The project focuses on creating an intuitive, visually engaging, and accessible 
 - **Results & Performance Tracking** – Helps users review their answers and monitor their progress.
 - **Premium Experience** – Presents additional learning features through a subscription concept.
 
-## 🎨 Design & Visual Identity
+## Design & Visual Identity
 
 DRIVEWISE features a clean, modern, and minimal visual style.
 
@@ -30,7 +30,7 @@ The interface is designed with a mobile-first approach, focusing on clarity, usa
 - Figma – UI/UX design and prototyping
 - Claude 
 
-## 📱 Main Screens
+## Main Screens
 
 1. Welcome
 2. Onboarding
@@ -40,15 +40,15 @@ The interface is designed with a mobile-first approach, focusing on clarity, usa
 6. Results
 7. Premium
 
-## 🎯 Project Goal
+## Project Goal
 
 The goal of DRIVEWISE is to explore and demonstrate the process of designing a mobile learning application, from user onboarding and interface design to interactive learning flows and progress tracking.
 
-## 🚀 Project Status
+## Project Status
 
 Currently in development.
 
-## 👩‍💻 Designer
+## Designer
 
 Enisa Džafić
 
